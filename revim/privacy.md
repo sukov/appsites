@@ -21,16 +21,19 @@ your searches, or anything that identifies you.
 When you pick, take, paste or share a photo to search, Revim:
 
 1. **Shrinks it on your device** to at most 1024 pixels on the longer side and saves it as a JPEG.
-2. **Uploads that copy to a free, anonymous file host**, which gives back a public link:
-   [uguu.se](https://uguu.se), which deletes files after 3 hours, or, when uguu.se is
-   unavailable, [x0.at](https://x0.at), which keeps files for days to weeks. Anyone who has
+2. **Sends that copy to Bing** (Microsoft), the same way as uploading a photo to Bing's visual
+   search on bing.com, and reads Bing's results page in a hidden browser view.
+3. **Uploads the copy to a free, anonymous file host** at the same time, which gives back a
+   public link: [uguu.se](https://uguu.se), which deletes files after 3 hours, or, when uguu.se
+   is unavailable, [x0.at](https://x0.at), which keeps files for days to weeks. Anyone who has
    the link can open the image while it is stored. The app does not publish the link anywhere.
-3. **Gives that link to search engines**: Bing (Microsoft) first, then Yandex and TinEye
-   only when Bing leaves gaps. Each one loads the image to find matches, and Revim reads
-   their results pages in a hidden browser view. What they do with the image and the request
-   is covered by their own privacy policies (linked below).
-4. **Labels the photo on your device** with Apple's Vision framework. That label never leaves
+4. **Gives that link to Yandex and TinEye only when Bing leaves gaps.** Each one loads the
+   image to find matches, and Revim reads their results pages in the same hidden way.
+5. **Labels the photo on your device** with Apple's Vision framework. That label never leaves
    your device.
+
+What Bing, Yandex and TinEye do with the image and the request is covered by their own privacy
+policies (linked below).
 
 If you tap one of the **More results from** rows, Google Lens, TinEye, Bing or Yandex opens in
 the in-app browser with the same link, and that site's own policy applies.
